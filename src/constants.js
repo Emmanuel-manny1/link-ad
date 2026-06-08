@@ -1,0 +1,58 @@
+export const listings = [
+  {
+    id: 1,
+    image: "/images/billboard2.png",
+    title: "Victoria Island LED Billboard",
+    location: "Lagos, Nigeria",
+    price: 450000,
+  },
+  {
+    id: 2,
+    image: "/images/billboard3.png",
+    title: "Victoria Island LED Billboard",
+    location: "Lagos, Nigeria",
+    price: 450000,
+  },
+  {
+    id: 3,
+    image: "/images/available-board.png",
+    title: "Victoria Island LED Billboard",
+    location: "Lagos, Nigeria",
+    price: 450000,
+  },
+  // {
+  //   id: 4,
+  //   image: "/images/available-board.png",
+  //   title: "Victoria Island LED Billboard",
+  //   location: "Lagos, Nigeria",
+  //   price: 450000,
+  // },
+  // {
+  //   id: 5,
+  //   image: "/images/available-board.png",
+  //   title: "Victoria Island LED Billboard",
+  //   location: "Lagos, Nigeria",
+  //   price: 450000,
+  // },
+  // {
+  //   id: 6,
+  //   image: "/images/available-board.png",
+  //   title: "Victoria Island LED Billboard",
+  //   location: "Lagos, Nigeria",
+  //   price: 450000,
+  // },
+  // {
+  //   id: 7,
+  //   image: "/images/available-board.png",
+  //   title: "Victoria Island LED Billboard",
+  //   location: "Lagos, Nigeria",
+  //   price: 450000,
+  // },
+  // {
+  //   id: 8,
+  //   image: "/images/available-board.png",
+  //   title: "Victoria Island LED Billboard",
+  //   location: "Lagos, Nigeria",
+  //   price: 450000,
+  // },
+];

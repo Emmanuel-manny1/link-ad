@@ -1,0 +1,405 @@
+/* 
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+:root {
+  --clr-lightgrey: #6c6c6c;
+  --clr-darkgrey: #4c4c4c;
+  --clr-orange: #ff6b00;
+  --clr-grey: #565656;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.photo-container {
+  width: 50%;
+  background-image: url("/public/images/Frame-10.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: end;
+  flex-direction: column;
+  border-radius: 20px;
+}
+
+.form-container {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 0 14px;
+  /* gap: 50px; */
+}
+
+.text {
+  padding: 20px;
+  color: #ffffff;
+}
+
+.adlink img {
+  width: 60px;
+}
+
+.form-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  /* gap: 150px; */
+  justify-content: space-between;
+  width: 100%;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inp {
+  display: flex;
+  border: 1px solid transparent;
+  background-color: rgba(130, 144, 165, 0.132);
+  border-radius: 5px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.inp > input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  padding: 10px;
+  /* width: 92%; */
+}
+
+.eye {
+  width: 20px;
+  padding-right: 5px;
+  padding-top: 10px;
+  cursor: pointer;
+}
+
+.eye:hover {
+  color: rgb(141, 40, 14);
+}
+
+.remember-me {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 15px;
+  cursor: pointer;
+}
+
+.pass {
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  width: 350px;
+}
+.sign-btn {
+  color: white;
+  background-color: var(--clr-orange);
+  border-radius: 8px;
+  padding: 10px 0;
+  border: none;
+  cursor: pointer;
+  transition: color;
+  transition-duration: 800ms;
+  margin-bottom: 5px;
+  width: 100%;
+}
+
+
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 70px;
+  margin-left: 20px;
+  font-weight: 400;
+  font-size: 18px;
+  font-style: regular;
+  padding-left: 20%;
+  color: #ffffff;
+}
+
+.nav > a {
+  text-decoration: none;
+}
+
+.nav > a > span {
+  color: "#ffffff";
+}
+
+.nav-text {
+  color: #ffffff;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.role-container {
+  background-color: #f2f2f2;
+  min-height: 100vh;
+  /* width: 100%; */
+}
+.role-section {
+  padding: 10px;
+  margin-top: 55px;
+}
+
+.role-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.role-cards-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.role-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: white;
+  align-items: center;
+  padding: 25px;
+  /* padding-bottom: 100px; */
+  width: 30%;
+  height: 300px;
+  line-height: 1.5;
+  text-align: center;
+  border-radius: 10px;
+  gap: 20px;
+}
+
+.role-text h1 {
+  color: var(--clr-grey);
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: regular;
+  font-size: 36px;
+}
+.role-text p {
+  color: var(--clr-grey);
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: regular;
+  font-size: 16px;
+}
+
+.role-title {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-style: Bold;
+  font-size: 22px;
+}
+
+.role-description {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: regular;
+  font-size: 20px;
+}
+
+.person {
+  width: 10%;
+  padding-top: 15px;
+}
+
+.sect {
+  color: white;
+  background-color: #ff6b00;
+  border-radius: 15px;
+  padding: 8px 0;
+  border: none;
+  cursor: pointer;
+  margin-top: 30px;
+  width: 70%;
+  text-decoration: none;
+}
+
+.log-btn {
+  color: white;
+  background-color: #4c4c4c;
+  border-radius: 8px;
+  padding: 10px 30px;
+  border: none;
+  cursor: pointer;
+  /* width: 10%; */
+  margin-left: 50px;
+  text-decoration: none;
+}
+
+.get-started {
+  margin-left: 40px;
+  color: white;
+  background-color: #ff6b00;
+  text-decoration: none;
+  border-radius: 5px;
+  padding: 10px;
+  border: none;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  width: 100%;;
+
+}
+
+.accordion {
+  width: 750px;
+  /* justify-content: start; */
+  align-items: center;
+}
+
+.item{
+  margin-bottom: 5px;
+  padding: 10px 20px;
+  /* color: black; */
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* color: red; */
+  border: solid black 1px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.title  h3 {
+  padding: 10px;
+}
+
+.ink {
+  padding: 10px;
+}
+
+.faq {
+  display: flex;
+   border: solid black 1px;
+   position: relative;
+   left: 20px;
+  width: 650px;
+  margin-top: 20px;
+  align-items: center;
+
+}
+.faq h1 {
+  padding: 10px;
+}
+
+.item{
+  margin-right: 10%;
+}
+.content {
+  max-height: 0;
+  overflow: hidden;
+  width: 100%;
+   /* border: solid black 1px; */
+}
+
+.content.show {
+  height: auto;
+  max-height: 500px;
+  /* width: 100%; */
+  border: solid black 1px;
+  
+}
+
+@media screen and (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: black;
+    padding: 15px;
+    width: 150px;
+    /* justify-content: space-between; */
+  }
+  .nav.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .photo-container {
+    display: none;
+  }
+  .form-container {
+    width: 100%;
+    align-items: center;
+  }
+
+  .role-text {
+    text-align: center;
+  }
+
+  .role-cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .role-card {
+    width: 70%;
+    padding: 20px;
+  }
+
+  .person {
+    width: 50px;
+  }
+
+  .role-title {
+    font-size: 16px;
+  }
+  .role-description {
+    font-size: 15px;
+  }
+}
