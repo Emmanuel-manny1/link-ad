@@ -15,7 +15,7 @@ export const listings = [
   },
   {
     id: 3,
-    image: "/images/available-board.png",
+    image: "/images/new-avail.png",
     title: "Victoria Island LED Billboard",
     location: "Lagos, Nigeria",
     price: 450000,

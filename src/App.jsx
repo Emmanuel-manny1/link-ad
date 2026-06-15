@@ -50,24 +50,3 @@ function App() {
 }
 
 export default App;
-
-// import { BrowserRouter, Routes, Route } from "react-router-dom";
-// import {DashboardLayout} from "./Components/dashboard-layout";
-
-// function App() {
-//   return (
-//     <BrowserRouter>
-//       <Routes>
-//         <Route path="/" element={<DashboardLayout title="Dashboard"><div className="p-6">Welcome back </div></DashboardLayout>} />
-//         <Route path="/explore-billboard" element={<DashboardLayout title="Explore Billboards"><div className="p-6">Explore Billboards</div></DashboardLayout>} />
-//         <Route path="/campaigns" element={<DashboardLayout title="Campaigns"><div className="p-6">Campaigns</div></DashboardLayout>} />
-//         <Route path="/saved-listings" element={<DashboardLayout title="Saved Listings"><div className="p-6">Saved Listings</div></DashboardLayout>} />
-//         <Route path="/settings" element={<DashboardLayout title="Settings"><div className="p-6">Settings</div></DashboardLayout>} />
-//         <Route path="/message" element={<DashboardLayout title="Messages"><div className="p-6">Messages</div></DashboardLayout>} />
-//         <Route path="/payments" element={<DashboardLayout title="Payments"><div className="p-6">Payments</div></DashboardLayout>} />
-//       </Routes>
-//     </BrowserRouter>
-//   );
-// }
-
-// export default App;

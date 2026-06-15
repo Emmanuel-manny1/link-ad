@@ -11,12 +11,12 @@ export const Role = () => {
       <div className="role-cards-container">
         <RoleCards
           title={"Advertisers"}
-          description={"Find the best ad placement suitable for your campaign"}
+          description={"Find the best ad placement suitable for your campaign."}
           img={"/images/ph-person.png"}
         />
         <RoleCards
           title={"Space Owners"}
-          description={"Find the best ad placement suitable for your campaign"}
+          description={"Connect with advertisers actively looking for spaces like yours."}
           img={"/images/ph-person.png"}
         />
       </div>

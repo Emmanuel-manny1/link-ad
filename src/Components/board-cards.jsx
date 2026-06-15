@@ -18,7 +18,7 @@ export const BoardCards = ({ img, title, location, price }) => {
       </div>
       <div className="flex gap-15 pt-6">
         <p className="font-semibold ">#{price} /week</p>
-        <button className="whitespace-nowrap rounded-xl bg-[#FF6B00] px-3 py-2 text-xs text-[#000000] cursor-pointer">
+        <button className="whitespace-nowrap rounded-xl bg-[#FF6B00] px-3 py-2 text-xs text-white cursor-pointer">
           View
         </button>
       </div>
