@@ -5,7 +5,6 @@ import "./App.css";
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Landing } from "./Pages/landing";
-import { Roles } from "./Pages/Roles";
 import { Login } from "./Pages/login";
 import { Registration } from "./Pages/registration";
 import { DashBoard } from "./Pages/dashboard";
@@ -18,6 +17,7 @@ import { Message } from "./Pages/message";
 import { CampaignDetail } from "./Pages/campaign-detail";
 import { SaveListing } from "./Pages/save-listing";
 import { DashboardLayout } from "./Components/dashboard-layout";
+import { Roles } from "./Pages/roles";
 
 function App() {
   return (
